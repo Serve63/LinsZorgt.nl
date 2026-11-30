@@ -8,8 +8,21 @@
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="preload" as="image" href="assets/images/site/linsey-bag-color-1400.webp" imagesrcset="assets/images/site/linsey-bag-color-800.webp 800w, assets/images/site/linsey-bag-color-1400.webp 1400w" imagesizes="100vw" fetchpriority="high">
-    <title>LinsZorgT | Bokscoaching & Therapie</title>
+    <link rel="preload" as="image" href="assets/images/site/bokscoaching-tilburg-bokszakken-1400.webp" imagesrcset="assets/images/site/bokscoaching-tilburg-bokszakken-800.webp 800w, assets/images/site/bokscoaching-tilburg-bokszakken-1400.webp 1400w" imagesizes="100vw" fetchpriority="high">
+    <title>LinsZorgT | Bokscoaching &amp; lichaamsgericht werken in Tilburg</title>
+    <meta name="description" content="Bokscoaching en lichaamsgericht werken in Tilburg en omgeving. Linsey Klaus helpt je bij stress, onzekerheid, grenzen en motivatie, met beweging in plaats van alleen praten.">
+    <link rel="canonical" href="https://www.linszorgt.nl/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:site_name" content="LinsZorgT">
+    <meta property="og:url" content="https://www.linszorgt.nl/">
+    <meta property="og:title" content="LinsZorgT | Bokscoaching &amp; lichaamsgericht werken in Tilburg">
+    <meta property="og:description" content="Voor wie vastloopt en via actie wil veranderen. Bokscoaching en lichaamsgericht werken in Tilburg en omgeving.">
+    <meta property="og:image" content="https://www.linszorgt.nl/assets/images/site/linszorgt-bokscoaching-tilburg-deelbeeld.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"LinsZorgT","description":"Bokscoaching en lichaamsgericht werken voor volwassenen, ouder en kind en duo's in Tilburg en omgeving.","url":"https://www.linszorgt.nl/","logo":"https://www.linszorgt.nl/assets/images/logo/linszorgt-bokscoaching-logo.webp","image":"https://www.linszorgt.nl/assets/images/site/linszorgt-bokscoaching-tilburg-deelbeeld.jpg","telephone":"+31648551774","email":"info@linszorgt.nl","founder":{"@type":"Person","name":"Linsey Klaus"},"address":{"@type":"PostalAddress","addressLocality":"Tilburg","addressCountry":"NL"},"areaServed":{"@type":"City","name":"Tilburg"},"knowsLanguage":"nl"}</script>
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/barlow-condensed-800i-latin.woff2" crossorigin>
     <style>
@@ -69,6 +82,7 @@ body.nav-open .nav-drawer-panel{transform: translateX(0);}
 .section-header{display: flex; flex-direction: column; align-items: center; text-align: center;}
 .section-header .eyebrow::before{width: 32px;}
 .hero .eyebrow::before{display: none;}
+.hero h1 .eyebrow{display: flex; font-family: 'Inter', sans-serif; font-style: normal; line-height: 1.4; text-wrap: wrap;}
 #aanpak .section-header h2{font-size: clamp(2.2rem, 3.6vw, 3.4rem); letter-spacing: -0.01em; text-wrap: balance;}
 .eyebrow::before{content: ''; width: 40px; height: 1px; background: var(--lz-accent); opacity: 0.5;}
 .fade-up{opacity: 0; transform: translateY(24px); filter: blur(6px); transition: opacity 0.9s ease, transform 0.9s var(--lz-ease-out-expo), filter 0.9s ease; will-change: opacity, transform, filter;}
@@ -556,6 +570,7 @@ html{background-color:#0a0a0a}
   .vaste-balk.zichtbaar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:1500;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(12,12,12,.96);border-top:1px solid rgba(255,255,255,.1);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);animation:balk-in .2s ease}
   .vaste-balk a{display:flex;align-items:center;justify-content:center;min-height:52px;text-decoration:none;font-weight:600;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}
   .vaste-balk .vb-start{flex:1;background:var(--lz-accent);color:#fff}
+  @media (max-width:360px){.vaste-balk .vb-start{font-size:.78rem;letter-spacing:.04em;white-space:nowrap}}
   .vaste-balk .vb-bel{width:56px;flex:none;border:1px solid rgba(255,255,255,.28);color:var(--lz-text-primary)}
   .vaste-balk .vb-bel svg{width:22px;height:22px}
   body.heeft-vaste-balk footer{padding-bottom:calc(6rem + env(safe-area-inset-bottom))}
@@ -666,13 +681,13 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
 
     <!-- Navigation -->
     <nav id="navbar">
-        <a href="#" class="logo" aria-label="LinsZorgT"><img src="assets/images/logo/linszorgt-logo.webp" alt="LinsZorgT" class="logo-img" width="440" height="118"></a>
+        <a href="#" class="logo" aria-label="LinsZorgT"><img src="assets/images/logo/linszorgt-bokscoaching-logo.webp" alt="LinsZorgT" class="logo-img" width="440" height="118"></a>
         <div class="nav-links">
             <a href="#aanpak">Werkwijze</a>
             <a href="#over">Over mij</a>
             <a href="#trajecten">Traject</a>
             <a href="#samen">Samen</a>
-            <a href="#contact" class="btn">Start direct</a>
+            <a href="#contact" class="btn">Plan een kennismaking</a>
         </div>
         <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-drawer" aria-expanded="false">
             <span class="nav-toggle-bars" aria-hidden="true"></span>
@@ -683,7 +698,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
         <div class="nav-drawer-backdrop" data-nav-close></div>
         <div class="nav-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
             <div class="nav-drawer-header">
-                <a href="#" class="logo" data-nav-link aria-label="LinsZorgT"><img src="assets/images/logo/linszorgt-logo.webp" alt="LinsZorgT" class="logo-img" width="440" height="118"></a>
+                <a href="#" class="logo" data-nav-link aria-label="LinsZorgT"><img src="assets/images/logo/linszorgt-bokscoaching-logo.webp" alt="LinsZorgT" class="logo-img" width="440" height="118"></a>
                 <button type="button" class="nav-drawer-close" aria-label="Sluit menu" data-nav-close>X</button>
             </div>
             <div class="nav-drawer-links">
@@ -691,22 +706,21 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
                 <a href="#over" data-nav-link>Over mij</a>
                 <a href="#trajecten" data-nav-link>Traject</a>
                 <a href="#samen" data-nav-link>Samen</a>
-                <a href="#contact" class="btn" data-nav-link>Start direct</a>
+                <a href="#contact" class="btn" data-nav-link>Plan een kennismaking</a>
             </div>
         </div>
     </div>
 
     <!-- Hero -->
     <section class="hero ho ho-1 ho-balk-3">
-        <div class="ho-bg"><img src="assets/images/site/linsey-bag-color-1400.webp" srcset="assets/images/site/linsey-bag-color-800.webp 800w, assets/images/site/linsey-bag-color-1400.webp 1400w" sizes="100vw" alt="Bokssessie met bokszakken" width="1400" height="1800" fetchpriority="high"></div>
+        <div class="ho-bg"><img src="assets/images/site/bokscoaching-tilburg-bokszakken-1400.webp" srcset="assets/images/site/bokscoaching-tilburg-bokszakken-800.webp 800w, assets/images/site/bokscoaching-tilburg-bokszakken-1400.webp 1400w" sizes="100vw" alt="Bokscoaching bij LinsZorgT in Tilburg: Linsey Klaus bij de bokszakken" width="1400" height="1800" fetchpriority="high"></div>
         <div class="ho-inner">
-            <div class="eyebrow">Bokscoaching &amp; Therapie</div>
-            <h1><span class="hero-line">VOOR WIE VASTLOOPT EN VIA</span><span class="hero-line accent">ACTIE WIL VERANDEREN!</span></h1>
-            <p class="hero-subtitle"><span class="alleen-groot">Mentale coaching en fysieke training in één. Voor stress, burn-out, motivatieproblemen en gebrek aan zelfvertrouwen. We werken niet alleen met woorden, maar met beweging.</span><span class="alleen-mobiel">Mentale coaching en training in één, bij stress, burn-out of weinig zelfvertrouwen.</span></p>
-            <div class="hero-actions"><a href="#contact" class="btn">Start direct</a><a href="#aanpak" class="btn outline">Bekijk aanpak</a></div>
+            <h1><span class="eyebrow">Bokscoaching &amp; lichaamsgericht werken</span><span class="hero-line">VOOR WIE VASTLOOPT EN VIA</span><span class="hero-line accent">ACTIE WIL VERANDEREN!</span></h1>
+            <p class="hero-subtitle"><span class="alleen-groot">Mentale coaching en lichaamsgericht werken in één. Voor stress, onzekerheid, moeite met grenzen, motivatieproblemen en persoonlijke ontwikkeling. We werken niet alleen met woorden, maar ook met beweging en ervaring.</span><span class="alleen-mobiel">Mentale coaching en lichaamsgericht werken in één, bij stress, onzekerheid of moeite met grenzen.</span></p>
+            <div class="hero-actions"><a href="#contact" class="btn">Plan een kennismaking</a><a href="#aanpak" class="btn outline">Bekijk aanpak</a></div>
         </div>
     </section>
-    <div class="ho-band ho-band--los ho-band--marquee" role="img" aria-label="Bokscoaching, Therapie, Stress, Burn-out, Motivatie, Zelfvertrouwen, Bewegen, Ontdekken, Stappen zetten"><div class="ho-marquee" aria-hidden="true"><div><span>Bokscoaching</span><i aria-hidden="true">✦</i><span>Therapie</span><i aria-hidden="true">✦</i><span>Stress</span><i aria-hidden="true">✦</i><span>Burn-out</span><i aria-hidden="true">✦</i><span>Motivatie</span><i aria-hidden="true">✦</i><span>Zelfvertrouwen</span><i aria-hidden="true">✦</i><span>Bewegen</span><i aria-hidden="true">✦</i><span>Ontdekken</span><i aria-hidden="true">✦</i><span>Stappen zetten</span><i aria-hidden="true">✦</i></div><div><span>Bokscoaching</span><i aria-hidden="true">✦</i><span>Therapie</span><i aria-hidden="true">✦</i><span>Stress</span><i aria-hidden="true">✦</i><span>Burn-out</span><i aria-hidden="true">✦</i><span>Motivatie</span><i aria-hidden="true">✦</i><span>Zelfvertrouwen</span><i aria-hidden="true">✦</i><span>Bewegen</span><i aria-hidden="true">✦</i><span>Ontdekken</span><i aria-hidden="true">✦</i><span>Stappen zetten</span><i aria-hidden="true">✦</i></div></div></div>
+    <div class="ho-band ho-band--los ho-band--marquee" role="img" aria-label="Bokscoaching, Lichaamsgericht werken, Stress, Burn-out, Motivatie, Zelfvertrouwen, Bewegen, Ontdekken, Stappen zetten"><div class="ho-marquee" aria-hidden="true"><div><span>Bokscoaching</span><i aria-hidden="true">✦</i><span>Lichaamsgericht werken</span><i aria-hidden="true">✦</i><span>Stress</span><i aria-hidden="true">✦</i><span>Burn-out</span><i aria-hidden="true">✦</i><span>Motivatie</span><i aria-hidden="true">✦</i><span>Zelfvertrouwen</span><i aria-hidden="true">✦</i><span>Bewegen</span><i aria-hidden="true">✦</i><span>Ontdekken</span><i aria-hidden="true">✦</i><span>Stappen zetten</span><i aria-hidden="true">✦</i></div><div><span>Bokscoaching</span><i aria-hidden="true">✦</i><span>Lichaamsgericht werken</span><i aria-hidden="true">✦</i><span>Stress</span><i aria-hidden="true">✦</i><span>Burn-out</span><i aria-hidden="true">✦</i><span>Motivatie</span><i aria-hidden="true">✦</i><span>Zelfvertrouwen</span><i aria-hidden="true">✦</i><span>Bewegen</span><i aria-hidden="true">✦</i><span>Ontdekken</span><i aria-hidden="true">✦</i><span>Stappen zetten</span><i aria-hidden="true">✦</i></div></div></div>
     
 
     <!-- Approach -->
@@ -726,7 +740,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
             <div class="approach-card fade-up" style="transition-delay: 0.1s;">
                 <div class="card-num">02</div>
                 <h3>Lichaam én hoofd</h3>
-                <p>In één sessie werken we aan fysieke kracht én mentale patronen. Door het lichaam in beweging te brengen, worden patronen niet alleen zichtbaar, maar ook letterlijk voelbaar. Dat maakt coaching effectiever en tijdsefficiënter.</p>
+                <p>In één sessie werken we aan fysieke kracht én mentale patronen. Door het lichaam in beweging te brengen, worden patronen niet alleen zichtbaar, maar ook letterlijk voelbaar. Dit biedt ruimte om gedrag te onderzoeken en nieuwe ervaringen op te doen.</p>
             </div>
 
             <div class="approach-card fade-up" style="transition-delay: 0.2s;">
@@ -740,7 +754,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
     <!-- About -->
     <section id="over" class="about-section ov ov-1">
         <div class="about-image-wrap fade-up">
-            <img src="assets/images/site/linsey-intake-1400.webp" srcset="assets/images/site/linsey-intake-800.webp 800w, assets/images/site/linsey-intake-1400.webp 1400w" sizes="(max-width: 1024px) 100vw, 55vw" alt="Linsey in gesprek tijdens een intake" class="about-image photo-color" width="1400" height="1800" loading="lazy" decoding="async">
+            <img src="assets/images/site/linsey-klaus-bokscoach-intakegesprek-1400.webp" srcset="assets/images/site/linsey-klaus-bokscoach-intakegesprek-800.webp 800w, assets/images/site/linsey-klaus-bokscoach-intakegesprek-1400.webp 1400w" sizes="(max-width: 1024px) 100vw, 55vw" alt="Linsey Klaus, bokscoach in Tilburg, tijdens een intakegesprek" class="about-image photo-color" width="1400" height="2100" loading="lazy" decoding="async">
         </div>
         
         <div class="about-content fade-up" style="transition-delay: 0.2s;">
@@ -748,6 +762,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
             <h2>Linsey Klaus</h2>
             <p>Lange tijd leefde ik vooral vanuit mijn hoofd: denken, analyseren, doorgaan. Tot ik merkte dat echte verandering pas ontstaat wanneer je ook gaat voelen en ervaren.</p>
             <p>In mijn coaching is ruimte voor alles wat zich aandient — ook spanning, emotie en weerstand. We onderzoeken hoe je met grenzen, controle en vertrouwen omgaat, in een gelijkwaardige samenwerking.</p>
+            <p>Ook begeleid ik kinderen en jongeren bij thema’s als emotieregulatie, zelfvertrouwen, weerbaarheid en het leren omgaan met spanning.</p>
             
             <div class="about-features">
                 <div class="about-feature">
@@ -892,7 +907,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
                 <p>Alles wat je wilt weten over bokscoaching, of het nu gaat om ervaring, geschiktheid of de eerste stap.</p>
                 
                 <div class="faq-visual">
-                    <img src="assets/images/site/linsey-mirror-color-1400.webp" srcset="assets/images/site/linsey-mirror-color-800.webp 800w, assets/images/site/linsey-mirror-color-1400.webp 1400w" sizes="(max-width: 1024px) 100vw, 45vw" alt="Spiegeloefening tijdens coaching" class="photo-color" width="1400" height="1800" loading="lazy" decoding="async">
+                    <img src="assets/images/site/lichaamsgericht-werken-spiegeloefening-1400.webp" srcset="assets/images/site/lichaamsgericht-werken-spiegeloefening-800.webp 800w, assets/images/site/lichaamsgericht-werken-spiegeloefening-1400.webp 1400w" sizes="(max-width: 1024px) 100vw, 45vw" alt="Lichaamsgericht werken: spiegeloefening tijdens bokscoaching" class="photo-color" width="1400" height="2100" loading="lazy" decoding="async">
                     <div class="faq-visual-text">"Geen vraag is te klein om te stellen"</div>
                 </div>
             </div>
@@ -901,7 +916,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
                 <div class="faq-item fade-up">
                     <button class="faq-question">
                         <span class="faq-num">01</span>
-                        <span class="faq-text">Kan bokstherapie helpen bij opgekropte frustratie?</span>
+                        <span class="faq-text">Kan bokscoaching helpen bij opgekropte frustratie?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-answer">
@@ -991,7 +1006,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
     <section id="contact" class="final-cta ct ct-1 cv-5">
         <div class="overlap-container fade-up">
             <div class="overlap-image">
-                <img src="assets/images/site/linsey-34-color-1400.webp" srcset="assets/images/site/linsey-34-color-800.webp 800w, assets/images/site/linsey-34-color-1400.webp 1400w" sizes="100vw" alt="Coachingsessie op de grond" class="photo-color" width="1400" height="1800" loading="lazy" decoding="async">
+                <img src="assets/images/site/bokscoaching-sessie-tilburg-1400.webp" srcset="assets/images/site/bokscoaching-sessie-tilburg-800.webp 800w, assets/images/site/bokscoaching-sessie-tilburg-1400.webp 1400w" sizes="100vw" alt="Bokscoaching sessie met Linsey Klaus van LinsZorgT" class="photo-color" width="1400" height="1681" loading="lazy" decoding="async">
             </div>
 
             <div class="overlap-content">
@@ -1017,7 +1032,7 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
     <footer>
         <div class="footer-inner">
             <div class="footer-brand">
-                <div class="footer-logo"><img src="assets/images/logo/linszorgt-logo.webp" alt="LinsZorgT" class="logo-img logo-img--footer" width="440" height="118"></div>
+                <div class="footer-logo"><img src="assets/images/logo/linszorgt-bokscoaching-logo.webp" alt="LinsZorgT logo" class="logo-img logo-img--footer" width="440" height="118"></div>
                 <p class="footer-tagline">Mentale coaching en fysieke training in één.<br>In Tilburg en omgeving.</p>
             </div>
 
@@ -1039,13 +1054,13 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
         </div>
 
         <div class="footer-bottom">
-            <div>&copy; 2026 LinsZorgT — Bokscoaching & Therapie</div>
+            <div>&copy; 2026 LinsZorgT — Bokscoaching &amp; lichaamsgericht werken</div>
             <div class="footer-credit"><a href="https://softora.nl/" target="_blank" rel="noopener">Website door softora.nl</a></div>
         </div>
     </footer>
 
     <div class="vaste-balk" aria-label="Snel contact">
-        <a class="vb-start" href="#contact">Start direct</a>
+        <a class="vb-start" href="#contact">Plan een kennismaking</a>
         <a class="vb-bel" href="tel:+31648551774" aria-label="Bel LinsZorgT: 06-48551774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
     </div>
     <script>
